@@ -346,3 +346,23 @@ body {
 .bottom-spacer {
     height: 80px;
 }
+
+.nav-item:hover {
+    background-color: #2ecc71;
+
+
+}
+
+.nav-item:first-child {
+    background-color: #2ecc71;
+}
+
+.progress-fill::after {
+    content: "65%";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.7rem;
+
+}
